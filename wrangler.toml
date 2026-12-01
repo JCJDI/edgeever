@@ -24,13 +24,13 @@ run_worker_first = ["/api/*", "/mcp", "/mcp/*", "/.well-known/oauth-protected-re
 [[d1_databases]]
 binding = "DB"
 database_name = "edgeever"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "1e364b7e-215a-4108-a45c-dbd3da4884e8"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
 binding = "RESOURCES"
-bucket_name = "edgeever-resources"
-preview_bucket_name = "edgeever-resources-preview"
+bucket_name = "edgeever-resources-jcjdi"
+preview_bucket_name = "edgeever-resources-jcjdi-preview"
 
 [observability]
 enabled = true
